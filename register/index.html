@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Register | Lucia Mooloolaba</title>
+<meta name="theme-color" content="#0f5257">
+<meta name="description" content="Register your interest in Lucia, Mooloolaba, for first access before public release.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@300;400;500;600&family=Manrope:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/site.css?v=2">
+<script>
+// Remember where a visitor first came from (e.g. the site sign's QR code) so the register form can record it.
+try { if (/utm_/.test(location.search) && !sessionStorage.getItem('luciaLanding')) sessionStorage.setItem('luciaLanding', location.href) } catch (e) {}
+</script>
+</head><body>
+<header class="bar">
+  <div class="wrap">
+    <a class="mark gold" href="/" aria-label="Lucia home">LUCIA</a>
+    <nav class="nav" aria-label="Lucia">
+      <a href="/">Home</a>
+      <a href="/location/">Location</a>
+      <a href="/lifestyle/">Lifestyle</a>
+      <a href="/apartments/">Apartments</a>
+      <a href="/register/" aria-current="page">Register</a>
+    </nav>
+  </div>
+</header>
+<div class="hero page"><img src="/img/photo-12-river.jpg" alt="Boats moored on the Mooloolaba River from above" style="object-position:50% 55%"></div>
+<main>
+  <section aria-labelledby="reg-h">
+    <div class="wrap narrow" style="max-width:760px">
+      <span class="script">register</span>
+      <h2 class="h" id="reg-h">Register your interest</h2>
+      <p class="addr">35 Smith Street, Mooloolaba</p>
+      <p class="lead">Be first to hear about Lucia's floor plans, pricing and early access. Fill in the form below, or email <a href="mailto:sales@broer.com.au">sales@broer.com.au</a>.</p>
+      <ul class="perks">
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a87c52" stroke-width="1.6" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span><b>Early access.</b> Choose your apartment a week before Lucia goes to the public.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a87c52" stroke-width="1.6" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span><b>Plans and pricing first.</b> Floor plans, finishes and prices as soon as they're ready.</span></li>
+        <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#a87c52" stroke-width="1.6" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span><b>Monthly updates.</b> A short email on approvals and construction progress.</span></li>
+      </ul>
+      <form id="eoi" novalidate>
+        <div class="field"><label for="firstname">First name</label><input type="text" id="firstname" name="firstname" autocomplete="given-name" required></div>
+        <div class="field"><label for="lastname">Last name</label><input type="text" id="lastname" name="lastname" autocomplete="family-name" required></div>
+        <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+        <div class="field"><label for="phone">Mobile <span style="font-weight:400;color:var(--muted)">(optional)</span></label><input type="tel" id="phone" name="phone" autocomplete="tel"></div>
+        <fieldset class="field full"><legend>I'm interested in</legend>
+          <div class="choices">
+            <label><input type="radio" name="lucia_apartment_type" value="Two-bedroom" id="t-2"> Two-bedroom</label>
+            <label><input type="radio" name="lucia_apartment_type" value="Penthouse" id="t-ph"> Penthouse</label>
+            <label><input type="radio" name="lucia_apartment_type" value="Not sure yet" id="t-ns"> Not sure yet</label>
+          </div>
+        </fieldset>
+        <fieldset class="field full"><legend>I'd be buying to</legend>
+          <div class="choices">
+            <label><input type="radio" name="lucia_buyer_type" value="Live in" id="b-live"> Live in</label>
+            <label><input type="radio" name="lucia_buyer_type" value="Invest" id="b-inv"> Invest</label>
+            <label><input type="radio" name="lucia_buyer_type" value="Not sure yet" id="b-ns"> Not sure yet</label>
+          </div>
+        </fieldset>
+        <label class="consent full field" for="consent"><input type="checkbox" id="consent" name="consent" required><span>Yes, email me Lucia updates and early-access offers. I can unsubscribe at any time.</span></label>
+        <div class="form-foot">
+          <button class="btn solid" type="submit">Register</button>
+          <small>Registering is free and doesn't commit you to buy. See the privacy notice below.</small>
+        </div>
+        <p class="err field full" id="form-err" role="alert" hidden></p>
+      </form>
+
+    </div>
+  </section>
+  <iframe class="map" title="Map showing 35 Smith Street, Mooloolaba" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=35%20Smith%20Street%2C%20Mooloolaba%20QLD%204557&amp;z=15&amp;output=embed"></iframe>
+</main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/">LUCIA</a>
+    <div class="place">Mooloolaba</div>
+    <p>35 Smith Street, Mooloolaba QLD 4557 · Developed by Broer · Enquiries: <a href="mailto:sales@broer.com.au">sales@broer.com.au</a></p>
+    <p id="privacy"><b>Privacy notice.</b> Broer collects your name and contact details to send you information about Lucia, including monthly updates and early-access offers. We don't sell or share your details with anyone else, other than the email service that sends our updates and the selling agent we appoint for Lucia. You can unsubscribe from any email, or ask us to see, correct or delete your details, by emailing sales@broer.com.au.</p>
+    <p>Images of the building are artist's impressions and subject to council approval. The design, finishes, number and mix of apartments may change. This website is not an offer, and registering your interest is not a contract or a reservation.</p>
+  </div>
+</footer>
+<script>
+// HubSpot form: fill in once the form exists. Empty = preview mode (nothing is sent).
+const HUBSPOT = { portalId: "443253652", formGuid: "696d2b23-4fee-4b1d-9f93-13d3f8663947" };
+
+const form = document.getElementById("eoi");
+const err = document.getElementById("form-err");
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  err.hidden = true;
+  const v = (id) => document.getElementById(id).value.trim();
+  const missing = [];
+  if (!v("firstname")) missing.push("first name");
+  if (!v("lastname")) missing.push("last name");
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v("email"))) missing.push("a valid email");
+  if (!document.getElementById("consent").checked) missing.push("a tick in the box so we can email you");
+  if (missing.length) { err.textContent = "Please add " + missing.join(", ") + "."; err.hidden = false; return; }
+
+  const pick = (name) => (form.querySelector(`input[name="${name}"]:checked`) || {}).value || "";
+  const note = [pick("lucia_apartment_type") && "Interested in: " + pick("lucia_apartment_type"), pick("lucia_buyer_type") && "Buying to: " + pick("lucia_buyer_type"), "Opted in to Lucia emails via website"].filter(Boolean).join(" · ");
+  const fields = [
+    ["firstname", v("firstname")], ["lastname", v("lastname")], ["email", v("email")], ["phone", v("phone")], ["message", note],
+  ].filter(([, value]) => value).map(([name, value]) => ({ name, value }));
+
+  if (HUBSPOT.formGuid) {
+    try {
+      const r = await fetch(`https://api-ap1.hsforms.com/submissions/v3/integration/submit/${HUBSPOT.portalId}/${HUBSPOT.formGuid}`, {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          fields, context: { pageUri: (() => { try { return sessionStorage.getItem("luciaLanding") || location.href } catch (e) { return location.href } })(), pageName: "Lucia Mooloolaba" },
+        }),
+      });
+      if (!r.ok) throw new Error(String(r.status));
+    } catch {
+      err.textContent = "That didn't go through. Please try again, or email sales@broer.com.au and we'll add you.";
+      err.hidden = false; return;
+    }
+  }
+  form.innerHTML = `<div class="thanks"><h3>Thank you, ${v("firstname").replace(/[<>&"]/g, "")}.</h3><p>You're on the Lucia list. We'll email you each month with progress, and you'll hear about early access before anyone else.</p>${HUBSPOT.formGuid ? "" : "<p style=\"color:var(--muted);font-size:14px\">Preview only: nothing was saved. Sign-ups start saving once the HubSpot form is connected.</p>"}</div>`;
+});
+</script>
+</body></html>
