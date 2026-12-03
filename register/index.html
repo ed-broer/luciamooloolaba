@@ -55,7 +55,7 @@ try { if (/utm_/.test(location.search) && !sessionStorage.getItem('luciaLanding'
             <label><input type="radio" name="lucia_buyer_type" value="Not sure yet" id="b-ns"> Not sure yet</label>
           </div>
         </fieldset>
-        <label class="consent full field" for="consent"><input type="checkbox" id="consent" name="consent" required><span>Yes, email me Lucia updates and news on release. I can unsubscribe at any time.</span></label>
+        <p class="agree full field">By registering you agree to receive updates about Lucia from Broer. You can unsubscribe at any time.</p>
         <div class="form-foot">
           <button class="btn solid" type="submit">Register</button>
           <small>Registering is free and doesn't commit you to buy. See the privacy notice below.</small>
@@ -90,11 +90,10 @@ form.addEventListener("submit", async (e) => {
   if (!v("firstname")) missing.push("first name");
   if (!v("lastname")) missing.push("last name");
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v("email"))) missing.push("a valid email");
-  if (!document.getElementById("consent").checked) missing.push("a tick in the box so we can email you");
   if (missing.length) { err.textContent = "Please add " + missing.join(", ") + "."; err.hidden = false; return; }
 
   const pick = (name) => (form.querySelector(`input[name="${name}"]:checked`) || {}).value || "";
-  const note = [pick("lucia_apartment_type") && "Interested in: " + pick("lucia_apartment_type"), pick("lucia_buyer_type") && "Buying to: " + pick("lucia_buyer_type"), "Opted in to Lucia emails via website"].filter(Boolean).join(" · ");
+  const note = [pick("lucia_apartment_type") && "Interested in: " + pick("lucia_apartment_type"), pick("lucia_buyer_type") && "Buying to: " + pick("lucia_buyer_type"), "Agreed to Lucia emails when registering on the website"].filter(Boolean).join(" · ");
   const fields = [
     ["firstname", v("firstname")], ["lastname", v("lastname")], ["email", v("email")], ["phone", v("phone")], ["message", note],
   ].filter(([, value]) => value).map(([name, value]) => ({ name, value }));
