@@ -55,7 +55,7 @@ try { if (/utm_/.test(location.search) && !sessionStorage.getItem('luciaLanding'
             <label><input type="radio" name="lucia_buyer_type" value="Not sure yet" id="b-ns"> Not sure yet</label>
           </div>
         </fieldset>
-        <p class="agree full field">By registering you agree to receive updates about Lucia from Broer. You can unsubscribe at any time.</p>
+        <p class="agree full field">By registering you agree to receive updates about Lucia and future Broer projects. You can unsubscribe at any time.</p>
         <div class="form-foot">
           <button class="btn solid" type="submit">Register</button>
           <small>Registering is free and doesn't commit you to buy. See the privacy notice below.</small>
@@ -72,7 +72,7 @@ try { if (/utm_/.test(location.search) && !sessionStorage.getItem('luciaLanding'
     <a class="brand" href="/">LUCIA</a>
     <div class="place">Mooloolaba</div>
     <p>35 Smith Street, Mooloolaba QLD 4557 · Developed by Broer · Enquiries: <a href="mailto:sales@broer.com.au">sales@broer.com.au</a></p>
-    <p id="privacy"><b>Privacy notice.</b> Broer collects your name and contact details to send you information about Lucia, including regular updates and news on release. We don't sell or share your details with anyone else, other than the email service that sends our updates and the selling agent we appoint for Lucia. You can unsubscribe from any email, or ask us to see, correct or delete your details, by emailing sales@broer.com.au.</p>
+    <p id="privacy"><b>Privacy notice.</b> Broer collects your name and contact details to send you information about Lucia, including regular updates and news on release, and about future Broer developments. We don't sell or share your details with anyone else, other than the email service that sends our updates and the selling agent we appoint for Lucia. You can unsubscribe from any email, or ask us to see, correct or delete your details, by emailing sales@broer.com.au.</p>
     <p>Images of the building are artist's impressions and subject to council approval. The design, finishes, number and mix of apartments may change. This website is not an offer, and registering your interest is not a contract or a reservation.</p>
   </div>
 </footer>
@@ -93,7 +93,7 @@ form.addEventListener("submit", async (e) => {
   if (missing.length) { err.textContent = "Please add " + missing.join(", ") + "."; err.hidden = false; return; }
 
   const pick = (name) => (form.querySelector(`input[name="${name}"]:checked`) || {}).value || "";
-  const note = [pick("lucia_apartment_type") && "Interested in: " + pick("lucia_apartment_type"), pick("lucia_buyer_type") && "Buying to: " + pick("lucia_buyer_type"), "Agreed to Lucia emails when registering on the website"].filter(Boolean).join(" · ");
+  const note = [pick("lucia_apartment_type") && "Interested in: " + pick("lucia_apartment_type"), pick("lucia_buyer_type") && "Buying to: " + pick("lucia_buyer_type"), "Agreed to emails about Lucia and future Broer projects when registering on the website"].filter(Boolean).join(" · ");
   const fields = [
     ["firstname", v("firstname")], ["lastname", v("lastname")], ["email", v("email")], ["phone", v("phone")], ["message", note],
   ].filter(([, value]) => value).map(([name, value]) => ({ name, value }));
