@@ -95,7 +95,7 @@ form.addEventListener("submit", async (e) => {
   const pick = (name) => (form.querySelector(`input[name="${name}"]:checked`) || {}).value || "";
   const note = [pick("lucia_apartment_type") && "Interested in: " + pick("lucia_apartment_type"), pick("lucia_buyer_type") && "Buying to: " + pick("lucia_buyer_type"), "Agreed to emails about Lucia and future Broer projects when registering on the website"].filter(Boolean).join(" · ");
   const fields = [
-    ["firstname", v("firstname")], ["lastname", v("lastname")], ["email", v("email")], ["phone", v("phone")], ["message", note],
+    ["firstname", v("firstname")], ["lastname", v("lastname")], ["email", v("email")], ["phone", v("phone")], ["lucia_apartment_type", pick("lucia_apartment_type")], ["lucia_buyer_type", pick("lucia_buyer_type")], ["message", note],
   ].filter(([, value]) => value).map(([name, value]) => ({ name, value }));
 
   if (HUBSPOT.formGuid) {
